@@ -1,17 +1,17 @@
 class Intelli < Formula
   desc "Local-first administration agent (Rystem.Intelli)"
   homepage "https://github.com/KeyserDSoze/Rystem.Intelli"
-  version "0.0.16"
+  version "0.0.17"
   license "Unlicense"
 
   on_macos do
     on_arm do
-      url "https://github.com/KeyserDSoze/Rystem.Intelli/releases/download/v0.0.16/intelli-0.0.16-darwin-arm64.tar.gz"
-      sha256 "0c0c7dc733707f64b5d4ff22365e61726251bd68678885e8fca6fc3fd9ca07d1"
+      url "https://github.com/KeyserDSoze/Rystem.Intelli/releases/download/v0.0.17/intelli-0.0.17-darwin-arm64.tar.gz"
+      sha256 "3170af8095d18ce39209f7ce3ab32a2a9067c102d24a9e1639de93f81d34871e"
     end
     on_intel do
-      url "https://github.com/KeyserDSoze/Rystem.Intelli/releases/download/v0.0.16/intelli-0.0.16-darwin-amd64.tar.gz"
-      sha256 "70b5071b76995492880e63186b34b2120165064649e014c46b8c7cff6e08596f"
+      url "https://github.com/KeyserDSoze/Rystem.Intelli/releases/download/v0.0.17/intelli-0.0.17-darwin-amd64.tar.gz"
+      sha256 "7871247230a3af7f8a076d471cfe949082daf90ae1a5d2ae628e8b52a274894b"
     end
   end
 
